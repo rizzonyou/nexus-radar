@@ -41,15 +41,15 @@ jobs:
         run: |
           git config user.name "nexus-radar-bot"
           git config user.email "nexus-radar-bot@users.noreply.github.com"
-          # Pull first: if new commits landed on main while this run
-          # was working (e.g. a model fix), pushing without this fails
-          # with "[rejected] main -> main (fetch first)".
-          git pull --rebase origin main
           git add NEXUS_STATE.md
           if git diff --cached --quiet; then
             echo "No state change, nothing to commit."
           else
             git commit -m "Nexus Radar state: $(date -u +%Y-%m-%d)"
+            # Pull AFTER committing: rebase refuses a dirty tree, and
+            # the script already modified NEXUS_STATE.md. If new commits
+            # landed on main while this run was working, pushing without
+            # this fails with "[rejected] main -> main (fetch first)".
+            git pull --rebase origin main
             git push || (git pull --rebase origin main && git push)
           fi
----
