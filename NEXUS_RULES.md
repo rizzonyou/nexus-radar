@@ -57,7 +57,7 @@ Aman says so.
 - Never hardcode secrets. Never print them. Never commit them into
   `NEXUS_STATE.md`, logs, or any file.
 - `LLM_MODEL` is configurable via an optional env var, default
-  `gemini-2.5-flash`, so the model can change without changing code.
+  `gemini-3.5-flash-lite`, so the model can change without changing code.
 
 ## 8. Phase 1 handoff format — keep it simple
 - Each Telegram item ends with a short, clean "Copy-to-Muse Action Block"
