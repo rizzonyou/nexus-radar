@@ -1,0 +1,47 @@
+name: Nexus Radar Daily
+
+on:
+  schedule:
+    # Daily 07:00 IST = 01:30 UTC
+    - cron: "30 1 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run Nexus Radar
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          LLM_MODEL: ${{ vars.LLM_MODEL || 'gemini-2.5-flash' }}
+          TRENDS_GEO: IN
+        run: python nexus_radar.py
+
+      - name: Commit state log (keep-alive)
+        if: always()
+        run: |
+          git config user.name "nexus-radar-bot"
+          git config user.email "nexus-radar-bot@users.noreply.github.com"
+          git add NEXUS_STATE.md
+          if git diff --cached --quiet; then
+            echo "No state change, nothing to commit."
+          else
+            git commit -m "Nexus Radar state: $(date -u +%Y-%m-%d)"
+            git push
+          fi
