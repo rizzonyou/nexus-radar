@@ -24,7 +24,7 @@ process exits non-zero (the workflow still commits the state file).
 Secrets: LLM_API_KEY, TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID are read
 strictly from environment variables / GitHub Encrypted Secrets.
 They are never hardcoded, printed, or written to NEXUS_STATE.md or logs.
-LLM_MODEL is an optional env var, default `gemini-2.5-flash`.
+LLM_MODEL is an optional env var, default `gemini-3.5-flash-lite`.
 
 Usage:
   python nexus_radar.py              # live run (needs all 3 secrets)
@@ -48,7 +48,7 @@ import requests
 
 # ---------------------------------------------------------------- config
 TRENDS_GEO = os.environ.get("TRENDS_GEO") or "IN"
-LLM_MODEL = os.environ.get("LLM_MODEL") or "gemini-2.5-flash"
+LLM_MODEL = os.environ.get("LLM_MODEL") or "gemini-3.5-flash-lite"
 STATE_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "NEXUS_STATE.md")
 
 HEADERS = {"User-Agent": "NexusRadar/1.0 (+https://github.com/rizzonyou/nexus-radar)"}
