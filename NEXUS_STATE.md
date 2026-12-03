@@ -1,11 +1,11 @@
 # Nexus Radar — State
 
-- Last run (UTC): 2026-12-02 03:50 UTC
-- Last run (IST): 2026-12-02 09:20 IST
+- Last run (UTC): 2026-12-03 04:05 UTC
+- Last run (IST): 2026-12-03 09:35 IST
 - Status: success
-- Viral pick: apl apollo share price
-- GitHub pick: mmrdaveloper-ui/aion-2-prompt-engineering
-- Lead pick: Compliance Engineer — TRM Labs
+- Viral pick: matangi rubber ipo gmp today
+- GitHub pick: kamalnandana/viruagent-automation-cli
+- Lead pick: Regional Marketing Communications Manager â€“ GCC — Pulse iD
 - Next run: daily 07:00 IST (01:30 UTC)
 - LLM model: gemini-3.5-flash-lite
 - Trends region: IN
