@@ -1,11 +1,11 @@
 # Nexus Radar — State
 
-- Last run (UTC): 2026-12-04 03:18 UTC
-- Last run (IST): 2026-12-04 08:48 IST
+- Last run (UTC): 2026-12-05 02:41 UTC
+- Last run (IST): 2026-12-05 08:11 IST
 - Status: success
-- Viral pick: monterrey vs guadalajara
-- GitHub pick: RidTheWann/RGblox
-- Lead pick: Transformation and Change Management Consultant — Crosslake Technologies
+- Viral pick: PM Modi Canada Visit
+- GitHub pick: B3D-Makers/openfang-auto-clip
+- Lead pick: Commercial Account Executive, Named - East — GitLab
 - Next run: daily 07:00 IST (01:30 UTC)
 - LLM model: gemini-3.5-flash-lite
 - Trends region: IN
