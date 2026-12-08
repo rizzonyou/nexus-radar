@@ -1,11 +1,12 @@
 # Nexus Radar — State
 
-- Last run (UTC): 2026-12-07 02:37 UTC
-- Last run (IST): 2026-12-07 08:07 IST
-- Status: success
-- Viral pick: mahua moitra
-- GitHub pick: Denise-works1992/selfbot-for-discord-win
-- Lead pick: Staff AI Engineer - Grafana AI/ML | Spain | Remote — Grafana Labs
+- Last run (UTC): 2026-12-08 12:16 UTC
+- Last run (IST): 2026-12-08 17:46 IST
+- Status: failed
+- Viral pick: -
+- GitHub pick: -
+- Lead pick: -
+- Error: llm: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent
 - Next run: daily 07:00 IST (01:30 UTC)
 - LLM model: gemini-3.5-flash-lite
 - Trends region: IN
