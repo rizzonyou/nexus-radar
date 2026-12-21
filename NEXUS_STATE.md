@@ -1,12 +1,12 @@
 # Nexus Radar — State
 
-- Last run (UTC): 2026-12-20 06:57 UTC
-- Last run (IST): 2026-12-20 12:27 IST
+- Last run (UTC): 2026-12-21 07:44 UTC
+- Last run (IST): 2026-12-21 13:14 IST
 - Status: failed
-- Viral pick: -
-- GitHub pick: -
-- Lead pick: -
-- Error: llm: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent
+- Viral pick: sta vs hea
+- GitHub pick: zeeekh35k/stock-signals
+- Lead pick: Associate Director, Systems and Process Excellence — Gilead
+- Error: telegram: 401 Client Error: Unauthorized for url: https://api.telegram.org/bot9188273606:AAGma9T6BkGZxMEXGX2YFJogV1B9SP8ypcg/sendMessage
 - Next run: daily 07:00 IST (01:30 UTC)
 - LLM model: gemini-3.5-flash-lite
 - Trends region: IN
