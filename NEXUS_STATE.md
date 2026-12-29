@@ -1,10 +1,10 @@
 # Nexus Radar — State
 
-- Last run (UTC): 2026-12-28 08:42 UTC
-- Last run (IST): 2026-12-28 14:12 IST
+- Last run (UTC): 2026-12-29 08:45 UTC
+- Last run (IST): 2026-12-29 14:15 IST
 - Status: failed
-- Viral pick: ક્રિકેટ
-- GitHub pick: putramartins6/opencode-ai
+- Viral pick: india gold rate forecast 2027
+- GitHub pick: 8toy/antigravity-skills
 - Lead pick: Content Orchestrator — Mission Inbox
 - Error: telegram: 401 Client Error: Unauthorized for url: https://api.telegram.org/bot9188273606:AAGma9T6BkGZxMEXGX2YFJogV1B9SP8ypcg/sendMessage
 - Next run: daily 07:00 IST (01:30 UTC)
