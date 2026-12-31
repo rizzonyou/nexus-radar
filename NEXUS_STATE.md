@@ -6,7 +6,7 @@
 - Viral pick: ओटीटी
 - GitHub pick: 8toy/antigravity-skills
 - Lead pick: Sales Engineering Director - Emerging Markets — Zscaler
-- Error: telegram: 401 Client Error: Unauthorized for url: https://api.telegram.org/bot9188273606:AAGma9T6BkGZxMEXGX2YFJogV1B9SP8ypcg/sendMessage
+- Error: telegram: 401 Client Error: Unauthorized for url: https://api.telegram.org/bot***/sendMessage
 - Next run: daily 07:00 IST (01:30 UTC)
 - LLM model: gemini-3.5-flash-lite
 - Trends region: IN

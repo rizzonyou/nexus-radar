@@ -39,6 +39,7 @@ import argparse
 import html
 import json
 import os
+import re
 import sys
 import urllib.parse
 import xml.etree.ElementTree as ET
@@ -79,6 +80,11 @@ def log(msg: str) -> None:
 
 def short_err(exc: Exception, limit: int = 180) -> str:
     text = str(exc).strip().replace("\n", " ") or exc.__class__.__name__
+    # Secrets must never reach logs/state: requests errors embed full URLs,
+    # e.g. https://api.telegram.org/bot<TOKEN>/sendMessage (leaked 2026-12-31).
+    text = re.sub(r"bot[0-9]+:[A-Za-z0-9_-]+", "bot***", text)
+    text = re.sub(r"[0-9]{8,}:[A-Za-z0-9_-]{30,}", "***", text)
+    text = re.sub(r"([?&](?:key|api_key|token)=)[^&\s]+", r"\1***", text)
     return text[:limit]
 
 
