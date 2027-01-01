@@ -1,11 +1,11 @@
 # Nexus Radar — State
 
-- Last run (UTC): 2026-12-31 08:28 UTC
-- Last run (IST): 2026-12-31 13:58 IST
+- Last run (UTC): 2027-01-01 08:50 UTC
+- Last run (IST): 2027-01-01 14:20 IST
 - Status: failed
-- Viral pick: ओटीटी
-- GitHub pick: 8toy/antigravity-skills
-- Lead pick: Sales Engineering Director - Emerging Markets — Zscaler
+- Viral pick: lottery sambad today
+- GitHub pick: KinGao294/voicedive
+- Lead pick: Sr. Manager, Core Operations — Samsara
 - Error: telegram: 401 Client Error: Unauthorized for url: https://api.telegram.org/bot***/sendMessage
 - Next run: daily 07:00 IST (01:30 UTC)
 - LLM model: gemini-3.5-flash-lite
